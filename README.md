@@ -1,6 +1,6 @@
 # Logging Framework (Java)
 
-Small Java repository demonstrating a **configurable, extensible logging framework** with log-level filtering and pluggable output destinations (console/file today; easy to add DB or others).
+Java repository demonstrating a **configurable, extensible logging framework** with log-level filtering and pluggable output destinations (console/file today; easy to add DB or others).
 
 This is a small, extensible **logging framework** implemented in Java.
 
